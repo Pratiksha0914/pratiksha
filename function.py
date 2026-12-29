@@ -1,18 +1,18 @@
-# a=132
-# b=345
-# c=879
-# d=890
-# a=int(input("enter the number:-"))
-#  copy=a
-# rev=0
-# while a>0:
-#     rev=rev*10+(a%10)
-#     a=a//10
+a=132
+b=345
+c=879
+d=890
+a=int(input("enter the number:-"))
+ copy=a
+rev=0
+while a>0:
+    rev=rev*10+(a%10)
+    a=a//10
 
-# if n==rev:
-#     print("palindrome number")
-# else:
-#     print("not palindrome number")
+if n==rev:
+    print("palindrome number")
+else:
+    print("not palindrome number")
 
 #the problem is we cannot use this code for multiple variables
 #it can be used for (a)
@@ -28,26 +28,26 @@
 # float()
 
 #user defined functions
-# def palindrome(a):#a is a parameter
-#     copy = a 
-#     rev = 0
-#     while a > 0:
-#             rev = rev * 10 + a % 10
-#             a //= 10
+def palindrome(a):#a is a parameter
+    copy = a 
+    rev = 0
+    while a > 0:
+            rev = rev * 10 + a % 10
+            a //= 10
 
-#     if copy == rev:
-#         print("palindrome number")
-#     else:
-#         print("not a palindrome")
-# a = 121
-# b = 258
-# c = 652
-# d = 252
+    if copy == rev:
+        print("palindrome number")
+    else:
+        print("not a palindrome")
+a = 121
+b = 258
+c = 652
+d = 252
 
-# palindrome(a)  #a is argument
-# palindrome(b)    
-# palindrome(c)    
-# palindrome(d)    
+palindrome(a)  #a is argument
+palindrome(b)    
+palindrome(c)    
+palindrome(d)    
 
 # parameters and arguments:
 #you can have multiple arguments and parameters:
@@ -59,11 +59,11 @@
 #types of arguments/parameter:
 #1) positional arguments:
 
-# def info(name,age,number,email):
-#     print(f"your name is {name}")
-#     print(f"your age is {age}")
-#     print(f"your number is {number}")
-#     print(f"your email is {email}")
+def info(name,age,number,email):
+    print(f"your name is {name}")
+    print(f"your age is {age}")
+    print(f"your number is {number}")
+    print(f"your email is {email}")
 
 #situation 1 -> you have to provide age before name
 
@@ -75,33 +75,33 @@
 
 #situation 2 -> you dont have the number of one student
 
-# def info(name,age,email,number= None,):
-#     print(f"your name is {name}")
-#     print(f"your age is {age}")
-#     print(f"your number is {number}")
-#     print(f"your email is {email}")
+def info(name,age,email,number= None,):
+    print(f"your name is {name}")
+    print(f"your age is {age}")
+    print(f"your number is {number}")
+    print(f"your email is {email}")
 
 # info("harsh",23,"harsh@gmail.com",9039485999)
 
 #after default parameters you cannot write normal parameters
 
 #stack memory
-# def hello1():
-#     hello2()
-#     print("hello1")
+def hello1():
+    hello2()
+    print("hello1")
 
-# def hello2():
-#     hello3()
-#     print("hello2")
+def hello2():
+    hello3()
+    print("hello2")
 
-# def hello3():
-#     hello4()
-#     print("hello3")
+def hello3():
+    hello4()
+    print("hello3")
 
-# def hello4():
-#     print("hello4")
+def hello4():
+    print("hello4")
 
-# hello1()
+hello1()
 
 #return keyword:
 
@@ -125,13 +125,13 @@ print(a)
 #you cannot use while loop
 #you cannot write print 500 times
 
-# def numbers(n):
-#     if n==501:
-#         return None
-#     print(n)
-#     numbers(n+1)
+def numbers(n):
+    if n==501:
+        return None
+    print(n)
+    numbers(n+1)
     
-# numbers(1)
+numbers(1)
 
 #print numbers from 500 to 1:
 def numbers(n):
